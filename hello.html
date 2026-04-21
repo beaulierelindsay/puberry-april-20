@@ -2,5 +2,23 @@
 <html>
    <body>
       <h1>Helllo World!</h1>
+      <img src="donuts.jpeg" />
+      <p>Hello, I'm Lindsay Beauliere</p>
+      <button
+         type="button"
+         onclick="document.getElementById('demo').innerHTML = Counter()"
+      >
+         Click me
+      </button>
+      <p id="demo"></p>
+      <script>
+         let x = 0;
+         function Counter() {
+            for (let i = 0; i < 1; i++) {
+               x = x + 1;
+            }
+            return x;
+         }
+      </script>
    </body>
 </html>
